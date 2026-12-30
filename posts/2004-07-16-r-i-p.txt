@@ -1,0 +1,11 @@
+---
+date: '2004-07-16T15:57:00+00:00'
+favorite: false
+feature_image: ''
+format: markdown
+slug: r-i-p
+tags: []
+title: R.I.P.
+---
+
+byebye nutmeg. i miss you. my puppy is gone =(
