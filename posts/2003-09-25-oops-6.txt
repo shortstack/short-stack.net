@@ -1,0 +1,23 @@
+---
+date: '2003-09-25T23:45:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: oops-6
+tags: []
+title: oops...
+---
+
+i kinda forgot to post yesterday. i'm still getting back into the swing of things. i'm not used to posting on here anymore. bleh.<br/><br/>
+
+so, i went to school today. that sucked. chemistry bites and so does english. i got my thesis written at least, and i know what i'm writing and all i need is more sources. i guess that means i'll be making a trip to the library one of these days. fun fun...<br/><br/>
+
+i worked 5-9 tonight. weeknights are always sooo slow. we're never busy. we'll get a handfull of people in every 30 minutes or so. i brought my calculus homework to work with me so i had something to do, plus i knocked calculus out of the way. good stuff.<br/><br/>
+
+i got a chicken caesar salad from burger king on the way home. big mistake. it wasn't that great. i don't think i'll be getting another one of those. i'll stick to panera.<br/><br/>
+
+i'm gonna go to sleep here in a few minutes. i figured i'd post a brief "update", if it even is one.<br/><br/>
+
+i'll be posting the crap i write in computer science sooner or later. we made these cool elevators (java), and we're starting to make a program like that <a href="https://web.archive.org/web/20030802154104/http://onelovestuff.com/Java_Simon_at.html">simon</a> game. it's gonna be sweet. i'll post that when it's finished too.<br/><br/>
+
+night guys.

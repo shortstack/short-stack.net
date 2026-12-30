@@ -1,0 +1,11 @@
+---
+date: '2002-12-23T17:40:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: 12-23-02
+tags: []
+title: 12/23/02
+---
+
+back from the LAN :) this weekend kicked ass.

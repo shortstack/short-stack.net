@@ -1,0 +1,11 @@
+---
+date: '2003-01-14T22:57:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: 01-14-03-4
+tags: []
+title: 01/14/03
+---
+
+new layout! it's about time ;) i hope y'all like it.

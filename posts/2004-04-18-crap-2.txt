@@ -2,10 +2,12 @@
 date: '2004-04-18T15:18:00+00:00'
 favorite: false
 feature_image: ''
-format: markdown
+format: html
 slug: crap-2
 tags: []
-title: 'crap'
+title: crap
 ---
 
-this will be another short post. i totally forgot to post the picture of the tulips shane sent me for easter :). they’re gorgeous
+this will be another short post. i totally forgot to post the picture of the tulips shane sent me for easter :). they're gorgeous &lt;3<br/><br/>
+
+pictures from this weekend are up in the gallery. i'll probably have more this afternoon, though. oh well. i've been out and about since friday afternoon, and i'm dreading school tomorrow. oh well. only 34 more days! HECK YEAH! i'm stoked about may, and the summer for that matter. it's gonna rock, and maybe even harder than last summer. that's hard to imagine. i can't wait!

@@ -1,0 +1,11 @@
+---
+date: '2004-01-05T03:40:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: grrr-3
+tags: []
+title: grrr
+---
+
+i'm finally sleepy but i still can't sleep. what the crap? let's see if whit can pull another all nighter. it's not like we'll do anything at school tomorrow worth listening to. everyone will be half dead anyway.

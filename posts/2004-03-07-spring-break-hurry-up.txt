@@ -1,0 +1,11 @@
+---
+date: '2004-03-07T23:21:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: spring-break-hurry-up
+tags: []
+title: spring break, hurry up
+---
+
+a week from now, i will be laying in the sun in orlando finally getting a tan again. :D thank goodness.

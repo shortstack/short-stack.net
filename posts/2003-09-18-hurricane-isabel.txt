@@ -1,0 +1,13 @@
+---
+date: '2003-09-18T23:56:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: hurricane-isabel
+tags: []
+title: hurricane isabel
+---
+
+oh yeah, this hurricane sucks, by the way. freezing cold rain and a ton of wind. at least it's turning into fall finally. the cold weather will be great :)<br/><br/>
+
+night guys :)

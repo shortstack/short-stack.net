@@ -2,10 +2,12 @@
 date: '2003-11-25T11:09:00+00:00'
 favorite: false
 feature_image: ''
-format: markdown
+format: html
 slug: life-is-great
 tags: []
-title: 'life is great'
+title: life is great
 ---
 
-i don’t think things could get any better. i know who i want to be with
+i don't think things could get any better. i know who i want to be with &lt;333, i got into college, my grades are up, plus, we've got a 5-day weekend and it's thanksgiving in 2 days. shane &amp; i are going to my dad's for dinner tonight, which i haven't done in a while, and tim is back home from georgia this week! shane is leaving for korea sunday, which is gonna leave me a mess for a pretty good while. he'll be gone for a year, and i'm gonna go crazy insane, but everything will come out good in the end. i've not been this happy in a looong, long time. =)<br/><br/>
+
+i won't be posting a lot this weekend. i've got more important things to do and certain people i'd rather be with!

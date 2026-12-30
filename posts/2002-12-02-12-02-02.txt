@@ -1,0 +1,14 @@
+---
+date: '2002-12-02T16:31:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: 12-02-02
+tags: []
+title: 12/02/02
+---
+
+<img alt="Photo" src="/content/images/wayback/039-64033.jpg"/><br/><br/>
+
+one word... wow.<br/>
+thanks gud :D

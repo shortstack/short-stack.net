@@ -1,0 +1,13 @@
+---
+date: '2002-12-11T22:17:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: 12-11-02
+tags: []
+title: 12/11/02
+---
+
+if i don't post much this week or the following week, here is why. this schedule added onto my normal schedule plus work = 150% stress level.<br/><br/>
+
+<img alt="Photo" src="/content/images/wayback/exam-schedule.jpg"/>

@@ -1,0 +1,34 @@
+---
+date: '2004-03-02T22:40:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: what-a-loser
+tags: []
+title: what a loser
+---
+
+some people are just dense. that's all there is to it.
+<dl>
+<dt>random person:
+</dt><dd>have u ever heard of my website? Short-stack.com
+</dd><dt>me:
+</dt><dd>funny
+</dd><dt>random person:
+</dt><dd>I wasn't being funny
+</dd><dt>me:
+</dt><dd>ok whatever
+</dd><dt>random person:
+</dt><dd>Just asking
+</dd><dt>random person:
+</dt><dd>Well have u?
+</dd><dt>random person:
+</dt><dd>No need to get annoyed or whatever, just asking so could u answer or are u too good for that
+</dd></dl>
+<dl>
+<dt>tim:
+</dt><dd>I knew u werent really the girl on the site
+</dd><dt>tim:
+</dt><dd>I KNEW IT
+</dd></dl>
+i guess i've just been a huge lie for the past 3 years. ha. i needed a good laugh. goodnight! ;)

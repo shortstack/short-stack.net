@@ -1,0 +1,11 @@
+---
+date: '2004-01-18T13:05:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: its-back
+tags: []
+title: it's back
+---
+
+the tagboard is up again. if it gets out of hand again, it's coming right back down.

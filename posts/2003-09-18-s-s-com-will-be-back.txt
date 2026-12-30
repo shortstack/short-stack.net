@@ -1,0 +1,13 @@
+---
+date: '2003-09-18T16:32:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: s-s-com-will-be-back
+tags: []
+title: s-s.com will be back!
+---
+
+finally... i got my computer up, got my internet after hours of working on it, and it all of a sudden turned on, and i still don't know how.<br/><br/>
+
+the domain will be up in a few days :)

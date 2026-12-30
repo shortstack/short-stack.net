@@ -2,11 +2,14 @@
 date: '2003-04-22T22:13:00+00:00'
 favorite: false
 feature_image: ''
-format: markdown
+format: html
 slug: 04-22-03
 tags: []
-title: '04/22/03'
+title: 04/22/03
 ---
 
-happy birthday zach!!! :)  
-today was so darn long… goodness. school seemed like it lasted forever. i stayed a little later though and talked to doug before we went home
+happy birthday zach!!! :)<br/><br/>
+
+today was so darn long... goodness. school seemed like it lasted forever. i stayed a little later though and talked to doug before we went home &lt;3 he had a laX game to go to and i had an appointment to get to at the mall. so i go up to the mall after i go home and blake's there, but i had to go down to the hair place by 4. so i come back at 4:30, and blake has already left! what a butthead :( anyway, i walked around for a while and talked to the people i knew that were working and i came home only to return about an hour and a half later. it's zach's birthday today so a whole bunch of us were back at the arcade. thomas got to see his woman again, and zach brought his along. i played DDR again with duane and definitely sucked. they put it on a harder one; i think they're trying to kill me.<br/><br/>
+
+i left the mall around 9 and came home. and now i'm sitting on my behind, bored as crap. and there's a huge bug <i>thing</i> flying around my head so uh, i'm about to go get something to hit it with. i'll post tomorrow.

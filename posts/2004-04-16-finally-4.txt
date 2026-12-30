@@ -1,0 +1,11 @@
+---
+date: '2004-04-16T18:06:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: finally-4
+tags: []
+title: finally
+---
+
+the week from hell is over, and it's the weekend. this post is short, because i'm getting out of here :D happy early birthday dad! i'll stop by there sometime tomorrow.

@@ -1,0 +1,11 @@
+---
+date: '2004-01-25T17:18:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: 01-25-04-3
+tags: []
+title: <3
+---
+
+some of my friends are just too good to me. pam, you are awesome. check this shiz out.

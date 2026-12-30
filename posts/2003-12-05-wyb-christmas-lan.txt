@@ -1,0 +1,15 @@
+---
+date: '2003-12-05T16:04:00+00:00'
+favorite: false
+feature_image: ''
+format: html
+slug: wyb-christmas-lan
+tags: []
+title: WYB christmas LAN =)
+---
+
+w00t! finally... a LAN. this is gonna be so much fun! thank you, <a href="https://web.archive.org/web/20031219034410/http://www.washyourbrain.com/">matt</a> and jay! &lt;3<br/><br/>
+
+since i'm going to the LAN, i'm taking my computer (duhhh), and my website will be down through saturday evening, and possibly through the rest of the weekend. it depends on whether or not my IP decides to change between the time i unplug here and the time i get back home on saturday... i'm crossing my fingers =D i hate DNS changes. i plan on switching to some place like no-ip.com so i can update my IP manually and just set my website to those DNS servers, but i seem to forget every time i update mine. let's hope i don't next time... it will be much less of a hassle.<br/><br/>
+
+i'm off to take a shower, e-mail a few people, and pack up my stuff! the site will be up for at least another hour and a half.
